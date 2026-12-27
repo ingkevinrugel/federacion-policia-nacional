@@ -148,7 +148,6 @@ El historial guarda el destinatario, el asunto y el resultado, pero no el cuerpo
 
 - **Una sola instancia.** Los límites de intentos, la configuración del correo y la cola de envíos viven en memoria.
 - **El correo no se reintenta.** Los envíos fallidos quedan en el historial, pero hay que atenderlos a mano.
-- **El cupo no es estricto con mucha carga.** Se comprueba justo antes de guardar, así que varias inscripciones simultáneas pueden superarlo.
 - **La tabla de posiciones sirve para deportes por equipos**, no para pruebas individuales como atletismo o natación.
 - **La validación de la cédula revisa el formato y el dígito verificador.** No confirma que la persona exista. El RUC se acepta solo para personas naturales, no para empresas.
 - **La eliminación cubre el registro de afiliación.** Las inscripciones a eventos se eliminan aparte, y el historial de correo conserva las direcciones 90 días.

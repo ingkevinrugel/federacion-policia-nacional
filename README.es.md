@@ -167,7 +167,7 @@ Más detalle en [Limitaciones](docs/ARQUITECTURA.md#limitaciones).
 
 ## Pruebas
 
-Todavía no hay pruebas unitarias ni integración continua. Cinco scripts, que se ejecutan a mano, recorren la API real: eventos, códigos QR, configuración de correo, envíos y plantillas. Cubren permisos, validaciones, cupos, duplicados y escaneos simultáneos.
+Todavía no hay pruebas unitarias ni integración continua. Seis scripts, que se ejecutan a mano, recorren la API real: eventos, cupos, códigos QR, configuración de correo, envíos y plantillas. Cubren permisos, validaciones, duplicados, e inscripciones y escaneos simultáneos.
 
 ## Próximos pasos
 

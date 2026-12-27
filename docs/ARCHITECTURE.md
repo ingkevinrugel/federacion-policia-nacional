@@ -150,7 +150,6 @@ The history stores the recipient, subject and result, but not the body of the me
 
 - **Single instance.** Rate limits, email settings and the email queue are held in memory.
 - **Email is not retried.** Failed messages stay in the history, but have to be handled by hand.
-- **Capacity is not strict under load.** It is checked just before saving, so simultaneous registrations can exceed it.
 - **Standings suit team sports**, not individual events such as athletics or swimming.
 - **ID validation checks the format and check digit.** It does not confirm that the person exists. Taxpayer numbers (RUC) are accepted for individuals only, not companies.
 - **Deletion covers the membership record.** Event registrations are deleted separately, and the email history keeps addresses for 90 days.
