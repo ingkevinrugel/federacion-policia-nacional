@@ -167,7 +167,7 @@ More detail in [Limitations](docs/ARCHITECTURE.md#limitations).
 
 ## Testing
 
-There are no unit tests or continuous integration yet. Six scripts, run by hand, exercise the real API: events, capacity, QR codes, email settings, delivery and templates. They cover permissions, validation, duplicates, and simultaneous registrations and scans.
+There are no unit tests or continuous integration yet. Several scripts, run by hand, exercise the real API: memberships, events, capacity, tournaments, QR codes, email settings, delivery and templates. They cover permissions, validation, duplicates, and simultaneous registrations and scans.
 
 ## Next steps
 
